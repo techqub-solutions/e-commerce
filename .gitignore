@@ -1,0 +1,11 @@
+.next
+node_modules
+.env
+.env.local
+.vercel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+dev-server.out.log
+dev-server.err.log
